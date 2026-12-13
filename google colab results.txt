@@ -1,0 +1,24 @@
+=== Dataset_A ===
+  ID-Val: {'EMA': 10.961968680089486, 'Prefix_Acc': 36.776867304481755, 'Attn_Entropy': 0.5690607258251735}
+  OOD-Comb: {'EMA': 1.0, 'Prefix_Acc': 23.718701631186168, 'Attn_Entropy': 0.5798941999673843}
+  OOD-Struct: {'EMA': 2.1999999999999997, 'Prefix_Acc': 19.54572419635452, 'Attn_Entropy': 0.6815835312008858}
+  OOD-Length: {'EMA': 0.0, 'Prefix_Acc': 11.527243048603761, 'Attn_Entropy': 0.7732557281851768}
+  Delta_gen_Comb: 9.961968680089486
+=== Dataset_B ===
+  ID-Val: {'EMA': 100.0, 'Prefix_Acc': 100.0, 'Attn_Entropy': 0.5734131336212158}
+  OOD-Comb: {'EMA': 67.0, 'Prefix_Acc': 84.72090225563915, 'Attn_Entropy': 0.6130398139357567}
+  OOD-Struct: {'EMA': 61.199999999999996, 'Prefix_Acc': 73.44043348529681, 'Attn_Entropy': 0.6003772541880608}
+  OOD-Length: {'EMA': 5.2, 'Prefix_Acc': 40.755928719302204, 'Attn_Entropy': 0.6193706318736076}
+  Delta_gen_Comb: 33.0
+=== Dataset_C ===
+  ID-Val: {'EMA': 10.738255033557047, 'Prefix_Acc': 35.05863234269327, 'Attn_Entropy': 0.7013663479260036}
+  OOD-Comb: {'EMA': 4.2, 'Prefix_Acc': 26.129085299805123, 'Attn_Entropy': 0.6811329275369644}
+  OOD-Struct: {'EMA': 1.6, 'Prefix_Acc': 18.865681916735046, 'Attn_Entropy': 0.854924812912941}
+  OOD-Length: {'EMA': 0.4, 'Prefix_Acc': 11.221856063367891, 'Attn_Entropy': 0.9376709461212158}
+  Delta_gen_Comb: 6.538255033557047
+=== Dataset_D ===
+  ID-Val: {'EMA': 100.0, 'Prefix_Acc': 100.0, 'Attn_Entropy': 0.3348600012915475}
+  OOD-Comb: {'EMA': 94.39999999999999, 'Prefix_Acc': 98.22428571428571, 'Attn_Entropy': 0.38255807012319565}
+  OOD-Struct: {'EMA': 1.6, 'Prefix_Acc': 34.4432194983447, 'Attn_Entropy': 0.5660615414381027}
+  OOD-Length: {'EMA': 1.0, 'Prefix_Acc': 30.407576641895574, 'Attn_Entropy': 0.7072280719876289}
+  Delta_gen_Comb: 5.6000000000000085
